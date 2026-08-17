@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# 工具内部文件
+.reasonix/
+
+# 输出产物
+output/
